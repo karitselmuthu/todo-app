@@ -1,1 +1,1 @@
-# todo-app[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/todo-app?style=flat-square)](https://github.com/karitselmuthu/todo-app/languages)
+**Languages:** [![Python 100.0%](https://img.shields.io/badge/Python-100.0%25-3776AB?style=flat-square)](https://github.com/karitselmuthu/todo-app/languages)
